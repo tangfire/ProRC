@@ -25,6 +25,7 @@ class RPRLServer(Server):
     def train(self):
         for i in range(self.global_rounds + 1):
             s_t = time.time()
+            self.current_round = i
             self.selected_clients = self.select_clients()
 
             for client in self.selected_clients:

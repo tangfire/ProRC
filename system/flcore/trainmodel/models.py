@@ -36,7 +36,7 @@ class BaseHeadSplit(nn.Module):
             head = self.base.classifier
             self.base.classifier = nn.AdaptiveAvgPool1d(feature_dim)
         else:
-            raise('The base model does not have a classification head.')
+            raise RuntimeError('The base model does not have a classification head.')
 
         if hasattr(args, 'heads'):
             self.head = eval(args.heads[cid % len(args.heads)])
