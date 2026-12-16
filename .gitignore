@@ -1,0 +1,32 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Experiment outputs and checkpoints
+temp/
+output/
+results/
+*.out
+*.log
+hs_err_pid*
+
+# Datasets (download / prepare separately)
+dataset/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+**/.DS_Store
+
+# Python packaging
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Environments
+.env
+.venv/
+venv/
